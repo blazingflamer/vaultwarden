@@ -28,6 +28,7 @@ services:
       - "traefik.http.routers.vaultwarden.tls.certresolver=cloudflare"
       - "traefik.http.routers.vaultwarden.tls=true"
       - "traefik.http.services.vaultwarden.loadbalancer.server.port=80"
+      - "traefik.http.routers.vaultwarden.middlewares=no-index@file"
       # Required headers for SharedArrayBuffer (LibreOffice WASM)
       # - "traefik.http.routers.vaultwarden.middlewares=vaultwarden-headers"
       # - "traefik.http.middlewares.vaultwarden-headers.headers.customresponseheaders.Cross-Origin-Opener-Policy=same-origin"
